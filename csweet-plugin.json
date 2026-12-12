@@ -15,7 +15,7 @@
   },
   "id": "com.csweet.business-affairs.ip-records-specialist",
   "name": "IP Records Specialist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": {
     "id": "com.csweet",
     "name": "C-Sweet"
@@ -143,6 +143,7 @@
   },
   "ui": [],
   "catalog": {
+    "license": { "spdxId": "LicenseRef-Unspecified" },
     "summary": "Checks evidence categories for patents, trademarks, copyright and licenses without receiving the underlying materials.",
     "longDescription": "Checks evidence categories for patents, trademarks, copyright and licenses without receiving the underlying materials. Returns up to three administrative follow-up topics for the requesting agent. Cannot advise, sign, pay or file.",
     "accentColor": "#266461",
